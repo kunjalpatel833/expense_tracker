@@ -2,6 +2,8 @@
 
 A full-stack web application designed to help users efficiently track and manage their personal expenses, budgets, and transactions. 
 
+🚀 **[Open Expense Tracker in Browser](http://localhost:3000)** *(Note: Both backend and frontend servers must be running locally)*
+
 ## Features
 
 - **Transaction Management**: Easily add, edit, and categorize your daily expenses and income.
